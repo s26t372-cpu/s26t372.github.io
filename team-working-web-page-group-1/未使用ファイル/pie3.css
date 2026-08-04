@@ -1,0 +1,36 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+  background-color: #faf7f2;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+top-img{
+    width: 80%;
+    max-width:  400px;
+    border-raduis :10px;
+    margin-botom :20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+.pie-img {
+  width: 300px;   /* 初期サイズ */
+  height: auto;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+}
+.feature-text{
+    font-size:18px;
+    line-height:1.6;
+}
+

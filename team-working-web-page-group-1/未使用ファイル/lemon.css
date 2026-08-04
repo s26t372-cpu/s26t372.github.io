@@ -1,0 +1,46 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: #fff6a8;
+}
+
+.container {
+    width: 77%;
+    margin: auto;
+    text-align: left;
+}
+
+/*img {
+    padding-top: 25px;
+}*/
+
+h1 {
+    font-family: serif;
+    border-bottom: 10px #1f3222 solid;
+    font-size: 60px;
+}
+
+h2 {
+    color: rgb(8, 34, 0);
+    border-bottom: 3px #1f3222 solid;
+    padding-bottom: 11px;
+}
+
+li {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.note {
+    display: block;
+    text-align: left;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.last_line {
+    width: 77%;
+    height: 90px;
+    border-top: 1.4px #969061 solid;
+    margin: auto;
+}

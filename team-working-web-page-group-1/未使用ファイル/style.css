@@ -1,0 +1,44 @@
+body {
+    font-family: sans-serif;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: #fff0c8;
+    color: #333;
+}
+
+h1 {
+    border-bottom: 3px solid #11360f;
+    padding-bottom: 10px;
+}
+
+h2 {
+    margin-top: 32px;
+    font-size: 1.1rem;
+    color: #11360f;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #11360f;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background: #11360f;
+    color: #fff0c8;
+}
+
+a {
+    color: #11360f;
+}

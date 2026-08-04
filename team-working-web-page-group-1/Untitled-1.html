@@ -1,0 +1,23 @@
+<script src='https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js'></script>
+function setup() {
+  // キャンバスのサイズを設定
+createCanvas(400, 400);
+}
+
+function draw() {
+  // 背景色（ダークグレー）
+background(30);
+
+  // 図形の枠線を消す
+noStroke();
+
+  // 中心から外側に向かって円を重ねて描くfor文
+for (let r = 380; r > 0; r -= 20) {
+    // 円の半径に応じて色（赤〜黄）を変化させる
+    fill(255, r * 0.6, 120);
+    
+    // キャンバスの中心 (200, 200) に円を描く
+    circle(200, 200, r);
+}
+}
+
